@@ -136,7 +136,7 @@ sorolearn-frontend/
 
 ### Prerequisites
 
-- Node.js 20+
+- Node.js 22.12+ (see `.nvmrc`)
 
 ### Run locally
 
