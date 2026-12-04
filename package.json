@@ -20,7 +20,7 @@
   ],
   "license": "MIT",
   "overrides": {
-    "dompurify": "^3.4.13"
+    "dompurify": "^3.5.1"
   },
   "dependencies": {
     "@monaco-editor/react": "^4.7.0",
