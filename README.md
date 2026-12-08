@@ -209,3 +209,7 @@ See [CONTRIBUTING.md](./CONTRIBUTING.md) for the full guidelines.
 ## Contributing
 
 Contributions are welcome, whether code, lesson content, or design. See [CONTRIBUTING.md](./CONTRIBUTING.md) for guidelines.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
