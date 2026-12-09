@@ -1,6 +1,7 @@
 import Link from "next/link";
 import LessonGrid from "@/components/LessonGrid";
 import { COURSES, totalLessonCount } from "@/lib/courses";
+import { REPO_URL } from "@/lib/links";
 
 const levelLabel: Record<string, string> = {
   beginner: "Beginner",
@@ -33,7 +34,7 @@ export default function Home() {
                 Start learning
               </Link>
               <a
-                href="https://github.com/sorolearn/sorolearn"
+                href={REPO_URL}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="bg-white/10 text-white font-semibold text-sm px-6 py-3 rounded-btn border border-white/30 hover:bg-white/20 transition"

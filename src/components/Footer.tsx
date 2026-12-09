@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { CONTRIBUTING_URL, LICENSE_URL, REPO_URL } from "@/lib/links";
 
 export default function Footer() {
   return (
@@ -30,7 +31,7 @@ export default function Footer() {
             Leaderboard
           </Link>
           <a
-            href="https://github.com/sorolearn/sorolearn/blob/main/CONTRIBUTING.md"
+            href={CONTRIBUTING_URL}
             target="_blank"
             rel="noopener noreferrer"
             className="text-[13px] text-ink hover:text-accent-text transition"
@@ -45,7 +46,7 @@ export default function Footer() {
         <div className="flex flex-col gap-2.5">
           <div className="text-xs font-bold uppercase tracking-wide text-ink-muted">Project</div>
           <a
-            href="https://github.com/sorolearn/sorolearn"
+            href={REPO_URL}
             target="_blank"
             rel="noopener noreferrer"
             className="text-[13px] text-ink hover:text-accent-text transition"
@@ -53,7 +54,7 @@ export default function Footer() {
             GitHub
           </a>
           <a
-            href="https://github.com/sorolearn/sorolearn/blob/main/LICENSE"
+            href={LICENSE_URL}
             target="_blank"
             rel="noopener noreferrer"
             className="text-[13px] text-ink hover:text-accent-text transition"
