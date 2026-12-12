@@ -17,6 +17,11 @@ updates:
       # them together.
       - dependency-name: typescript
         update-types: ["version-update:semver-major"]
+      # ESLint 10: it lints cleanly, but eslint-config-next's plugins
+      # (import, jsx-a11y, react) only declare support up to ESLint 9, so npm
+      # reports invalid peers. Move once eslint-config-next supports it.
+      - dependency-name: eslint
+        update-types: ["version-update:semver-major"]
       # Tailwind 4 needs a migration (the PostCSS plugin moved to
       # @tailwindcss/postcss and config moves into CSS). Do it as planned work.
       - dependency-name: tailwindcss
